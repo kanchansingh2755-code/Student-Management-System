@@ -24,6 +24,17 @@ The Student Management System is designed to manage student records efficiently.
 - Menu-driven console interface
 - MySQL database connectivity
 
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/student-management-menu.png)
+
+### Add Student
+![Add Student](screenshots/add-student.png)
+
+### View Students
+![View Students](screenshots/view-students.png)
+
 ## Database Structure
 
 **Database name:** `student_management`
