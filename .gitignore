@@ -1,0 +1,17 @@
+# Maven generated files
+target/
+
+# Java compiled files
+*.class
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Log files
+*.log
